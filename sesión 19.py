@@ -161,4 +161,5 @@ def menu():
             break
         else:
             print("\n❌ Opción no válida. Por favor, elige un número del 1 al 7.")
+
 menu()
